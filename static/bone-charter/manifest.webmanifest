@@ -1,0 +1,11 @@
+{
+  "name": "The Bone Charter",
+  "short_name": "Bone Charter",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#140c1c",
+  "theme_color": "#140c1c",
+  "icons": [{ "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
